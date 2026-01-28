@@ -34,7 +34,7 @@ function Analysis() {
 
   // Mock technical indicators based on pair (randomized for demo)
   // In a real app, you would calculate these from the chartData array
-  const getIndicators = (pair: string) => {
+  const getIndicators = () => {
     return {
       rsi: 45 + Math.random() * 20,
       macd: (Math.random() - 0.5) * 0.005,
@@ -43,7 +43,7 @@ function Analysis() {
     }
   }
 
-  const indicators = useMemo(() => getIndicators(selectedPair), [selectedPair])
+  const indicators = useMemo(() => getIndicators(), [selectedPair])
 
   const handleDeepAnalysis = async () => {
     const latestPrice =
@@ -61,7 +61,7 @@ Provide support and resistance levels, trend analysis, and a trading recommendat
   }
 
   return (
-    <div className="p-8 max-w-[1600px] mx-auto">
+    <div className="p-8 max-w-400 mx-auto">
       <header className="mb-8">
         <h1 className="text-3xl font-bold text-slate-900">
           Technical Analysis

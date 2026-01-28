@@ -64,7 +64,7 @@ export function ForexChart({
   }, [pair, onDataFetched])
 
   return (
-    <Card className="p-6 h-[500px] flex flex-col">
+    <Card className="p-6 h-125 flex flex-col">
       <div className="flex justify-between items-center mb-6">
         <div>
           <h2 className="text-xl font-bold">{pair}</h2>

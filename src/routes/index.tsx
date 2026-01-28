@@ -42,7 +42,7 @@ Recent high: ${high.toFixed(4)}, Low: ${low.toFixed(4)}.`
   }
 
   return (
-    <div className="p-8 max-w-[1600px] mx-auto">
+    <div className="p-8 max-w-400 mx-auto">
       <header className="mb-8 flex items-center justify-between">
         <div>
           <h1 className="text-3xl font-bold text-slate-900">Market Overview</h1>

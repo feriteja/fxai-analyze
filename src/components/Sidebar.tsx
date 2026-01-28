@@ -12,7 +12,7 @@ export function Sidebar() {
   return (
     <div className="h-screen w-64 bg-slate-900 text-white flex flex-col border-r border-slate-800">
       <div className="p-6">
-        <h1 className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-teal-400 bg-clip-text text-transparent">
+        <h1 className="text-2xl font-bold bg-linear-to-r from-blue-400 to-teal-400 bg-clip-text text-transparent">
           FX Analyze
         </h1>
       </div>
